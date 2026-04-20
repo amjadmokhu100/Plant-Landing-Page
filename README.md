@@ -51,4 +51,7 @@ Plantify helps users transform their living spaces into green, relaxing environm
 - Footer with newsletter subscription  
 
 ---
-
+### 📌 Notes
+- This is a frontend-only project
+- No backend or database required
+- Make sure all images exist in public/images/
